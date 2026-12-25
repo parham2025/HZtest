@@ -1,0 +1,51 @@
+{
+  "name": "react-vite-tailwind",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@fontsource/amiri": "^5.3.1",
+    "@fontsource/aref-ruqaa": "^5.3.1",
+    "@fontsource/baloo-2": "^5.3.1",
+    "@fontsource/baloo-bhaijaan-2": "^5.3.1",
+    "@fontsource/blaka": "^5.3.1",
+    "@fontsource/blaka-hollow": "^5.3.1",
+    "@fontsource/cairo": "^5.3.1",
+    "@fontsource/changa": "^5.3.1",
+    "@fontsource/chango": "^5.3.1",
+    "@fontsource/el-messiri": "^5.3.1",
+    "@fontsource/harmattan": "^5.3.1",
+    "@fontsource/lalezar": "^5.3.1",
+    "@fontsource/lemonada": "^5.3.1",
+    "@fontsource/mada": "^5.3.1",
+    "@fontsource/markazi-text": "^5.3.1",
+    "@fontsource/noto-kufi-arabic": "^5.3.1",
+    "@fontsource/noto-sans-arabic": "^5.3.1",
+    "@fontsource/rakkas": "^5.3.1",
+    "@fontsource/readex-pro": "^5.3.1",
+    "@fontsource/reem-kufi": "^5.3.1",
+    "@fontsource/vazirmatn": "^5.3.1",
+    "@fontsource/vibes": "^5.3.1",
+    "clsx": "2.1.1",
+    "react": "19.2.6",
+    "react-dom": "19.2.6",
+    "tailwind-merge": "3.4.0",
+    "three": "^0.188.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "4.1.17",
+    "@types/node": "22.19.17",
+    "@types/react": "19.2.7",
+    "@types/react-dom": "19.2.3",
+    "@vitejs/plugin-react": "5.1.1",
+    "tailwindcss": "4.1.17",
+    "typescript": "5.9.3",
+    "vite": "7.3.7",
+    "vite-plugin-singlefile": "2.3.0"
+  }
+}
